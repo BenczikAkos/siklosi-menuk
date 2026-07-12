@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="hu">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+        />
+        <title>Siklósi étlapok</title>
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+            html,
+            body {
+                margin: 0;
+                width: 100%;
+                overflow-x: hidden;
+            }
+            body {
+                font-family:
+                    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                    sans-serif;
+                padding: 20px;
+                padding-bottom: calc(120px + env(safe-area-inset-bottom));
+                background: #f0f2f5;
+                text-align: center;
+            }
+            .gallery {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                align-items: center;
+            }
+            .card {
+                background: white;
+                border-radius: 12px;
+                overflow: hidden;
+                width: 100%;
+                max-width: 400px;
+            }
+            .card img {
+                width: 100%;
+                height: auto;
+                display: block;
+            }
+            .card p {
+                margin: 12px;
+                color: #333;
+                font-weight: 500;
+            }
+        </style>
+    </head>
+    <body>
+        <main class="gallery">
+            <article class="card">
+                <img
+                    src="https://siklos.net/images/stories/menu/ketsiraly.jpg"
+                    alt="Két Sirály étlap"
+                />
+                <p>Két Sirály</p>
+            </article>
+            <article class="card">
+                <img
+                    src="https://siklos.net/images/stories/menu/piknik.jpg"
+                    alt="Piknik étlap"
+                />
+                <p>Piknik</p>
+            </article>
+            <article class="card">
+                <img
+                    src="https://siklos.net/images/stories/menu/vasuti01.jpg"
+                    alt="Vasúti étlap"
+                />
+                <p>Vasúti</p>
+            </article>
+            <article class="card">
+                <img
+                    src="https://siklos.net/images/stories/menu/bistro-menu.jpg"
+                    alt="Bisztró étlap"
+                />
+                <p>Bisztró</p>
+            </article>
+            <article class="card">
+                <img
+                    src="https://siklos.net/images/stories/menu/sooska-menu.jpg"
+                    alt="Soóska étlap"
+                />
+                <p>Soóska</p>
+            </article>
+            <article class="card">
+                <img
+                    src="https://www.siklos.net/images/stories/menu/ciao-ciao-harkany-menu.jpg"
+                    alt="Ciao Ciao Harkány étlap"
+                />
+                <p>Ciao Ciao Harkány</p>
+            </article>
+        </main>
+    </body>
+</html>
